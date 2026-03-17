@@ -6,20 +6,20 @@ export const employees = [
     { id: 5, name: "Dávid", role: "Developer", salary: 850000 }
 ];
 
-/**
- * Task 1: Find The High Rollers
- * Return an array of names of employees who earn more than the given limit.
- */
 export function getHighEarners(staff, limit) {
-    return [];
+    return staff
+        .filter(employee => employee.salary > limit)
+        .map(employee => employee.name);
 }
 
-/**
- * Task 2: Status Update
- * The company is having a 'Developer' bonus day.
- * Increase the salary of all "Developer" roles by 10%.
- * Return the updated array.
- */
 export function applyDevBonus(staff) {
-    return [];
+    return staff.map(employee => {
+        if (employee.role === 'Developer') {
+            return {
+                ...employee,
+                salary: Math.round(employee.salary * 1.1)
+            };
+        }
+        return employee;
+    });
 }
