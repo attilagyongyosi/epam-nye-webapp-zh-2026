@@ -1,14 +1,61 @@
-* {
-    box-sizing: border-box;
+/* betűtípus  */
+body {
+    font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    font-family: Arial, sans-serif;
 }
 
-html {
-    font-size: 10px;
+/* Fejléc */
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-top: 30px;
+    margin-bottom: 30px;
 }
 
+/* Konténer és kártyák stílusa  */
+
+/*  középre */
 #employee-container {
-    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* középre igazítása */
+    gap: 15px; /* Távolság */
+}
+
+/* kártya kinézete */
+.employee-card {
+    display: flex;
+    align-items: center;
+    border: 1px solid #888;
+    border-radius: 5px; /*lekerekítés  */
+    padding: 10px 15px;
+    width: 400px;
+    box-sizing: border-box;
+}
+
+/* A profilkép stílusa  */
+.employee-pic {
+    width: 32px;
+    height: 32px;
+    margin-right: 15px; /* Távolság a fekete doboz és a szöveg között */
+    display: block;
+}
+
+/* A szövegeket tartalmazó belső doboz */
+.employee-details {
+    display: flex;
+    flex-direction: column;
+}
+
+/*félkövér */
+.employee-name {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+
+
+.employee-role {
+    font-size: 14px;
 }
