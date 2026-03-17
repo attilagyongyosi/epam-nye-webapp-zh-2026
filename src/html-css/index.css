@@ -9,6 +9,46 @@ html {
     font-size: 10px;
 }
 
+h1 {
+    text-align: center;
+    font-size: 3.2rem;
+    margin: 2rem 0;
+}
+
 #employee-container {
     width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 0 2rem;
+}
+
+.employee-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+.employee-pic {
+    width: 32px;
+    height: 32px;
+}
+
+.employee-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.employee-name {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.employee-role {
+    font-size: 1.6rem;
 }
