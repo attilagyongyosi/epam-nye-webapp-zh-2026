@@ -9,6 +9,98 @@ html {
     font-size: 10px;
 }
 
+/* Page layout */
+body {
+    background: #ffffff;
+    color: #111;
+}
+
+/* Center the main content and constrain its width to match the design */
 #employee-container {
+    max-width: 620px; /* container width similar to design */
+    margin: 2.4rem auto; /* vertical spacing and centered horizontally */
+    padding: 0 1.6rem;
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem; /* space between cards */
+}
+
+/* Header styles (the header element is in index.html) */
+header {
+    text-align: center;
+    margin-top: 1.2rem;
+}
+
+header h1 {
+    font-size: 3.6rem; /* ~36px */
+    font-weight: 700;
+    margin-bottom: 1.6rem;
+    line-height: 1;
+}
+
+/* Employee card */
+.employee-card {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    background: #ffffff;
+    border: 1.6px solid #6b6b6b; /* visible rounded border like in design */
+    border-radius: 8px;
+    padding: 1.2rem 1.6rem;
+    width: 100%;
+    min-height: 5.6rem; /* gives consistent height for card */
+    box-shadow: none;
+}
+
+/* Picture */
+.employee-pic {
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    border-radius: 2px;
+    object-fit: cover;
+    background: #000;
+    display: block;
+}
+
+/* Layout for textual content inside the card.
+   The HTML template may use different elements; these selectors cover common cases. */
+.employee-card .employee-info,
+.employee-card .info {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Name and role styling */
+.employee-card .employee-name,
+.employee-card h2,
+.employee-card strong {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #111;
+    line-height: 1.1;
+}
+
+.employee-card .employee-role,
+.employee-card p,
+.employee-card small {
+    font-size: 1.4rem;
+    color: #333;
+    margin-top: 0.2rem;
+}
+
+/* Ensure cards stack with spacing on small screens as well */
+@media (max-width: 480px) {
+    #employee-container {
+        padding: 0 1rem;
+    }
+
+    header h1 {
+        font-size: 3rem;
+    }
+
+    .employee-card {
+        padding: 1rem;
+    }
 }
