@@ -3,7 +3,7 @@ export const employees = [
     { id: 2, name: "Gergő", role: "Designer", salary: 750000 },
     { id: 3, name: "Zoltán", role: "Developer", salary: 1100000 },
     { id: 4, name: "Eszter", role: "Manager", salary: 1200000 },
-    { id: 5, name: "Dávid", role: "Developer", salary: 850000 }
+    { id: 5, name: "Dávid", role: "Developer", salary: 850000 },
 ];
 
 /**
@@ -11,7 +11,12 @@ export const employees = [
  * Return an array of names of employees who earn more than the given limit.
  */
 export function getHighEarners(staff, limit) {
-    return [];
+    return staff
+        .filter(
+            (person) =>
+                typeof person.salary === "number" && person.salary > limit,
+        )
+        .map((person) => person.name);
 }
 
 /**
@@ -21,5 +26,11 @@ export function getHighEarners(staff, limit) {
  * Return the updated array.
  */
 export function applyDevBonus(staff) {
-    return [];
+    // Return a new array and do not mutate the original objects
+    return staff.map((person) => {
+        if (person.role === "Developer") {
+            return { ...person, salary: Math.round(person.salary * 1.1) };
+        }
+        return { ...person };
+    });
 }
