@@ -7,8 +7,31 @@
 
 html {
     font-size: 10px;
-}
 
+}
+#cim {
+    text-align: center;
+    font-size: 2.5rem;
+}
 #employee-container {
     width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 2rem;
+}
+
+
+
+.employee-pic {
+    width: 32px;
+    height: 32px;
+}
+.employee-card {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    margin: 2rem;
+    border: 2px solid grey;
+    border-radius: 10px;
+    gap: 1rem;
 }
