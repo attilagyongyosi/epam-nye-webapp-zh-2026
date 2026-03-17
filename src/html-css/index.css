@@ -4,11 +4,49 @@
     padding: 0;
     font-family: Arial, sans-serif;
 }
-
+header{
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
 html {
     font-size: 10px;
 }
 
 #employee-container {
     width: 100%;
+}
+
+.employee-card {
+display: flex;
+align-items: center;
+gap: 1rem;
+
+border: 2px solid black;
+border-radius: 10px;
+
+padding: 1rem;
+background-color: white;
+
+}
+
+.employee-pic {
+width: 40px;
+height: 40px;
+border-radius: 50%;
+}
+
+.employee-info {
+display: flex;
+flex-direction: column;
+}
+
+.employee-name {
+font-size: 1.4rem;
+font-weight: bold;
+}
+
+.employee-role {
+font-size: 1.2rem;
+color: #555;
 }
