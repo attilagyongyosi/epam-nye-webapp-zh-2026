@@ -11,7 +11,9 @@ export const employees = [
  * Return an array of names of employees who earn more than the given limit.
  */
 export function getHighEarners(staff, limit) {
-    return [];
+    return staff
+        .filter(e => e.salary > limit)
+        .map(e => e.name);
 }
 
 /**
@@ -21,5 +23,12 @@ export function getHighEarners(staff, limit) {
  * Return the updated array.
  */
 export function applyDevBonus(staff) {
-    return [];
+    const updated = staff.map(e => {
+        if (e.role === "Developer") {
+            const newSalary = Math.round(e.salary * 1.1);
+            return { ...e, salary: newSalary };
+        }
+        return e;
+    });
+    return updated;
 }

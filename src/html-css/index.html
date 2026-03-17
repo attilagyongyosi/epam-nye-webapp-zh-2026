@@ -1,16 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Company Directory</title>
-        <link rel="stylesheet" href="./index.css">
-        <script src="./index.js" type="module"></script>
-    </head>
-    <body>
-        <!-- Task 1: Add a webpage header here with the text "Our Company", according to design.jpg -->
-
-        <main id="employee-container">
-            <!--
+  <head>
+    <meta charset="UTF-8" />
+    <title>Company Directory</title>
+    <link rel="stylesheet" href="./index.css" />
+    <script src="./index.js" type="module"></script>
+  </head>
+  <body>
+    <!-- Task 1: Add a webpage header here with the text "Our Company", according to design.jpg -->
+    <h1>Our Company</h1>
+    <main id="employee-container">
+      <!--
                 Task 2: Implement the look-and-feel given in design.jpg
 
                 Look at the picture in this directory.
@@ -29,15 +29,23 @@
 
                 You DON'T have to be 100% pixel-perfect, but similar to the picture.
             -->
-            <template id="employee-template">
-                <div class="employee-card">
-                    <img class="employee-pic" src="https://placehold.co/32x32/000000/FFFFFF/png" alt="profile picture">
-                    <!--
+      <template id="employee-template">
+        <div class="employee-card">
+          <img
+            class="employee-pic"
+            src="https://placehold.co/32x32/000000/FFFFFF/png"
+            alt="profile picture"
+          />
+          <div class="employee-info">
+            <span class="employee-name">{{employee-name}}</span>
+            <span class="employee-role">{{employee-role}}</span>
+          </div>
+          <!--
                         Use the placeholders {{employee-name}} and {{employee-role}} in your HTML.
                         They will be replaced with actual text by the JavaScript logic automatically.
                      -->
-                </div>
-            </template>
-        </main>
-    </body>
+        </div>
+      </template>
+    </main>
+  </body>
 </html>
