@@ -1,0 +1,7 @@
+﻿A megoldás elkészítéséhez AI asszisztenst (OpenAI Codex / ChatGPT) használtam.
+Az AI a következőkben segített:
+- a HTML/CSS elrendezés elkészítése a design.jpg alapján
+- a JavaScript függvények megírása a src/js/index.js fájlban
+- a tesztek futtatása és az eredmények ellenőrzése
+
+A végső döntéseket és a beadást én ellenőriztem.

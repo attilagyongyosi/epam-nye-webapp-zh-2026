@@ -1,4 +1,4 @@
-* {
+﻿* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -9,6 +9,60 @@ html {
     font-size: 10px;
 }
 
+body {
+    background: #ffffff;
+    color: #111111;
+}
+
+.page-header {
+    text-align: center;
+    margin: 2.4rem 0 1.6rem;
+}
+
+.page-header h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
 #employee-container {
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+    padding-bottom: 2rem;
+}
+
+.employee-card {
+    width: min(520px, 90%);
+    border: 2px solid #9c9c9c;
+    border-radius: 6px;
+    padding: 1.4rem 1.6rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    background: #ffffff;
+}
+
+.employee-pic {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.employee-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.employee-name {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.employee-role {
+    font-size: 1.4rem;
+    color: #222222;
 }
